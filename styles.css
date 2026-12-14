@@ -1,0 +1,1011 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100c16;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.topo {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #100c16;
+    border-bottom: 1px solid #ffffff18;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #d58bbd;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e99bce;
+}
+
+.hero {
+    min-height: 650px;
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(120deg, #180f20, #39213d);
+}
+
+.hero-texto {
+    max-width: 550px;
+}
+
+.subtitulo {
+    color: #e9a2d0;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: .9;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #e9a2d0;
+}
+
+.hero-texto p {
+    line-height: 1.8;
+    color: #ded4e2;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 28px;
+    background: #d989bd;
+    color: #160e19;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.botao:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.hero-foto {
+    width: 42%;
+    max-width: 430px;
+    height: 490px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px #0008;
+}
+
+.hero-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.secao {
+    padding: 100px 10%;
+}
+
+.secao h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.sobre {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.sobre img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.sobre h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: #e9a2d0;
+}
+
+.sobre p {
+    color: #cfc5d2;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    padding: 45px 25px;
+    min-height: 170px;
+    background: linear-gradient(145deg, #35223b, #1c1424);
+    border: 1px solid #ffffff18;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #d989bd;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #e9a2d0;
+}
+
+.lista-musicas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.lista-musicas p {
+    background: #24192d;
+    border: 1px solid #ffffff12;
+    padding: 20px;
+    border-radius: 8px;
+    color: #f3e8f4;
+    transition: .3s;
+}
+
+.lista-musicas p:hover {
+    background: #49304b;
+    transform: translateX(5px);
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+}
+
+.credito {
+    color: #aa9eae;
+    font-size: 11px;
+    margin-top: 18px;
+}
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    background: #09070d;
+    color: #b9aabd;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #e9a2d0;
+    letter-spacing: 5px;
+}
+
+@media (max-width: 750px) {
+    .topo {
+        height: auto;
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 65px 7%;
+    }
+
+    .hero-foto {
+        width: 100%;
+        height: 400px;
+    }
+
+    .secao {
+        padding: 65px 7%;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .cards,
+    .galeria,
+    .lista-musicas {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria img {
+        height: 300px;
+    }
+}
+
+/* ==================================
+   TATEVERSE - TOP 5 MUSICAS
+================================== */
+
+.top-musicas {
+    background:
+        radial-gradient(ellipse at top, #492747 0%, #160e1c 55%, #100c16 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.ranking-titulo {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.coroa-titulo {
+    display: block;
+    font-size: 55px;
+    color: #f4c6e4;
+    animation: coroaFlutuar 2.5s ease-in-out infinite;
+    text-shadow: 0 0 25px #ed91cf;
+}
+
+.ranking-titulo h2 {
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin: 10px 0;
+}
+
+.ranking-titulo h2 span {
+    color: #e99bce;
+}
+
+.ranking-descricao {
+    color: #cdb8cf;
+    font-size: 14px;
+}
+
+.ranking-lista {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ranking-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 30px;
+    border: 1px solid #ffffff20;
+    border-radius: 15px;
+    background: linear-gradient(110deg, #291b30, #19121f);
+    transition: .35s ease;
+    position: relative;
+    overflow: hidden;
+    animation: aparecer 0.7s ease both;
+}
+
+.ranking-card:nth-child(2) {
+    animation-delay: .1s;
+}
+
+.ranking-card:nth-child(3) {
+    animation-delay: .2s;
+}
+
+.ranking-card:nth-child(4) {
+    animation-delay: .3s;
+}
+
+.ranking-card:nth-child(5) {
+    animation-delay: .4s;
+}
+
+.ranking-card:hover {
+    transform: translateX(10px) scale(1.02);
+    border-color: #e99bce;
+    box-shadow: 0 10px 35px #e99bce25;
+}
+
+.ranking-card.primeiro {
+    padding: 35px 30px;
+    border: 2px solid #e9b4dc;
+    background:
+        linear-gradient(110deg, #64365f, #29172f, #17101e);
+    box-shadow: 0 0 35px #dc83c52b;
+}
+
+.ranking-card.primeiro::after {
+    content: "👑";
+    position: absolute;
+    right: 25px;
+    top: -12px;
+    font-size: 75px;
+    opacity: .15;
+    transform: rotate(15deg);
+}
+
+.posicao {
+    min-width: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 27px;
+    font-weight: 900;
+    color: #f1b8df;
+}
+
+.coroa {
+    font-size: 35px;
+    animation: brilhar 2s infinite;
+}
+
+.medalha {
+    font-size: 35px;
+}
+
+.numero-ranking {
+    font-size: 30px;
+    color: #b99abf;
+}
+
+.musica-info {
+    flex: 1;
+    z-index: 1;
+}
+
+.musica-info .tag {
+    display: inline-block;
+    color: #f1b8df;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.musica-info h3 {
+    font-size: 23px;
+    margin-bottom: 7px;
+    color: white;
+}
+
+.musica-info p {
+    color: #c8b8cc;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.ranking-estrelas {
+    color: #f5c5e7;
+    letter-spacing: 3px;
+    font-size: 16px;
+    z-index: 1;
+}
+
+.primeiro .musica-info h3 {
+    font-size: 30px;
+    color: #ffe1f5;
+}
+
+.ranking-final {
+    text-align: center;
+    margin-top: 60px;
+    color: #e9a2d0;
+    letter-spacing: 4px;
+    font-weight: 800;
+    line-height: 2.5;
+}
+
+.ranking-final span:first-child {
+    display: block;
+    font-size: 45px;
+}
+
+.ranking-final span:last-child {
+    font-size: 13px;
+}
+
+@keyframes coroaFlutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes brilhar {
+    0%, 100% {
+        filter: drop-shadow(0 0 3px #f7c4e9);
+        transform: scale(1);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 15px #ff8ddd);
+        transform: scale(1.15);
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 650px) {
+    .ranking-card,
+    .ranking-card.primeiro {
+        padding: 22px 15px;
+        gap: 13px;
+    }
+
+    .posicao {
+        min-width: 45px;
+    }
+
+    .musica-info h3 {
+        font-size: 17px;
+    }
+
+    .musica-info p {
+        font-size: 10px;
+    }
+
+    .ranking-estrelas {
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+
+    .ranking-card.primeiro .musica-info h3 {
+        font-size: 21px;
+    }
+}
+
+/* HERO COM FOTO REAL DA TATE */
+
+.hero-tate {
+    min-height: 720px;
+    background:
+        linear-gradient(90deg,
+            rgba(13, 8, 19, .98) 0%,
+            rgba(25, 12, 29, .78) 48%,
+            rgba(20, 10, 25, .25) 100%),
+        url("https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/bltfc653b32af76c00c/6998ca247323af421d2bce04/t100-next-2025-tate-mcrae-01.jpg?auto=webp&branch=production&crop=4%3A5&quality=75&width=3840");
+
+    background-size: cover;
+    background-position: center 35%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero-tate .hero-texto {
+    max-width: 570px;
+}
+
+/* HISTÓRIA */
+
+.historia-tate {
+    background: #130d19;
+}
+
+.historia-cabecalho {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.historia-cabecalho h2 span {
+    color: #e99bce;
+}
+
+.historia-cabecalho > p:last-child {
+    color: #cbbdce;
+    line-height: 1.8;
+}
+
+.historia-intro {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    align-items: center;
+    gap: 55px;
+    max-width: 1000px;
+    margin: auto auto 90px;
+}
+
+.historia-intro img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    box-shadow: 0 15px 45px #0008;
+}
+
+.historia-tag {
+    color: #e99bce;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 800;
+}
+
+.historia-intro h3 {
+    font-size: 30px;
+    margin: 18px 0;
+}
+
+.historia-intro p {
+    color: #cbbdce;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* LINHA DO TEMPO */
+
+.linha-do-tempo {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+    padding-left: 35px;
+}
+
+.linha-do-tempo::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: linear-gradient(#e99bce, #69426c, transparent);
+}
+
+.momento {
+    position: relative;
+    margin-bottom: 35px;
+    padding: 25px 30px;
+    border: 1px solid #ffffff18;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #281b30, #19121f);
+    transition: .3s;
+}
+
+.momento::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 32px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #e99bce;
+    box-shadow: 0 0 15px #e99bce;
+}
+
+.momento:hover {
+    transform: translateX(8px);
+    border-color: #e99bce;
+}
+
+.ano {
+    color: #e99bce;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.momento h3 {
+    margin: 10px 0;
+    font-size: 22px;
+}
+
+.momento p {
+    color: #cbbdce;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.destaque-momento {
+    background: linear-gradient(110deg, #593454, #25162d);
+    border-color: #e99bce;
+}
+
+/* FOTO FINAL */
+
+.historia-foto-final {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    max-width: 1000px;
+    margin: 90px auto 0;
+}
+
+.historia-foto-final img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.historia-foto-final h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.historia-foto-final p:last-child {
+    color: #cbbdce;
+    line-height: 1.9;
+}
+
+/* TOP 5 COM FOTO AO FUNDO */
+
+.top-musicas {
+    background:
+        linear-gradient(rgba(14, 8, 19, .88), rgba(14, 8, 19, .96)),
+        url("https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/bltfcaa9a4b9ffa0c6b/6998ca1783ec376ac4c7af63/t100-next-2025-tate-mcrae-02.jpg?auto=webp&branch=production&crop=4%3A5&quality=75&width=3840");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+@media (max-width: 750px) {
+    .hero-tate {
+        background-position: 65% center;
+        min-height: 600px;
+    }
+
+    .historia-intro,
+    .historia-foto-final {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-intro img,
+    .historia-foto-final img {
+        height: 350px;
+    }
+
+    .top-musicas {
+        background-attachment: scroll;
+    }
+}
+
+/* ==================================
+   AJUSTE DO ENQUADRAMENTO DAS FOTOS
+================================== */
+
+/* FOTO PRINCIPAL DA CAPA */
+.hero-tate {
+    background-size: cover;
+    background-position: 75% 25%;
+    background-repeat: no-repeat;
+}
+
+/* FOTO DA HISTÓRIA */
+.historia-intro img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 14px;
+}
+
+/* FOTO FINAL DA HISTÓRIA */
+.historia-foto-final img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 14px;
+}
+
+/* FOTOS DA GALERIA */
+.galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 12px;
+}
+
+/* FOTO DE FUNDO DO TOP 5 */
+.top-musicas {
+    background-size: cover;
+    background-position: 70% 20%;
+    background-repeat: no-repeat;
+}
+
+/* CELULAR */
+@media (max-width: 750px) {
+    .hero-tate {
+        background-position: 65% top;
+        min-height: 600px;
+    }
+
+    .historia-intro img,
+    .historia-foto-final img {
+        height: 380px;
+        object-position: center 15%;
+    }
+
+    .galeria img {
+        height: 320px;
+        object-position: center 15%;
+    }
+}
+
+/* MÚSICAS CLICÁVEIS */
+
+.ranking-card {
+    display: flex;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.ranking-card:focus-visible {
+    outline: 3px solid #f3b5df;
+    outline-offset: 5px;
+}
+
+.assistir {
+    display: inline-block;
+    margin-top: 12px;
+    color: #f3b5df;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.ranking-card:hover .assistir {
+    color: white;
+    letter-spacing: 3px;
+}
+
+/* ÁLBUNS CLICÁVEIS */
+
+.album-link {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    min-height: 200px;
+}
+
+.album-link:hover {
+    border-color: #e99bce;
+    box-shadow: 0 12px 35px #e99bce30;
+}
+
+.album-ano {
+    color: #e99bce;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.album-abrir {
+    margin-top: 20px;
+    color: #f3b5df;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.album-link:focus-visible {
+    outline: 3px solid #f3b5df;
+    outline-offset: 5px;
+}
+
+.galeria-tate {
+    background: linear-gradient(135deg, #160e1c, #2c1830);
+}
+
+.galeria-tate .titulo-secao {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.galeria-tate .titulo-secao h2 span {
+    color: #e99bce;
+}
+
+.galeria-tate .titulo-secao > p:last-child {
+    color: #cbbdce;
+}
+
+.galeria-grande {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 280px;
+    gap: 18px;
+}
+
+.galeria-grande img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 13px;
+    transition: transform .4s, filter .4s;
+}
+
+.galeria-grande img:hover {
+    transform: scale(1.035);
+    filter: brightness(1.15);
+}
+
+.galeria-grande img:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+@media (max-width: 700px) {
+    .galeria-grande {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 190px;
+    }
+
+    .galeria-grande img:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+}
+
+/* GALERIA DE SHOWS - TATEVERSE */
+
+.galeria-shows {
+    padding: 90px 8%;
+    background: linear-gradient(180deg, #100b18, #1b1025);
+}
+
+.galeria-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.galeria-titulo span {
+    color: #d99be9;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.galeria-titulo h2 {
+    color: white;
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.galeria-titulo p {
+    color: #c5b8cc;
+}
+
+.shows-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.shows-grid a {
+    position: relative;
+    display: block;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 18px;
+    text-decoration: none;
+    background: #24172d;
+}
+
+.shows-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.shows-grid a:hover img {
+    transform: scale(1.07);
+}
+
+.shows-grid span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 15px 18px;
+    color: white;
+    font-weight: bold;
+    background: linear-gradient(transparent, rgba(0,0,0,.9));
+}
+
+@media (max-width: 650px) {
+    .shows-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shows-grid a {
+        height: 300px;
+    }
+
+    .galeria-titulo h2 {
+        font-size: 32px;
+    }
+}
